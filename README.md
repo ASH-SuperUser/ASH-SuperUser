@@ -1,6 +1,6 @@
+<!--
 ## Hi there 👋
 
-<!--
 **ASH-SuperUser/ASH-SuperUser** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
@@ -14,3 +14,20 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+```
+
+
+  /$$$$$$         /$$$$$$        /$$   /$$
+ /$$__  $$       /$$__  $$      | $$  | $$
+| $$  \ $$      | $$  \__/      | $$  | $$
+| $$$$$$$$      |  $$$$$$       | $$$$$$$$
+| $$__  $$       \____  $$      | $$__  $$
+| $$  | $$       /$$  \ $$      | $$  | $$
+| $$  | $$      |  $$$$$$/      | $$  | $$
+|__/  |__/       \______/       |__/  |__/
+                                          
+                                          
+```
+[@ASH-SuperUser](https://github.com/ASH-SuperUser)
+`Hi there 👋`
